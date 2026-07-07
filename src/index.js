@@ -226,12 +226,16 @@ app.post("/api/suggestions-from-ingredients", async (req, res) => {
 });
 
 // ============================================================
-// Start server
+// Start server (local / VPS) + Export for Vercel
 // ============================================================
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`[Baby Bites] Server running on port ${PORT}`);
-});
+if (!process.env.VERCEL) {
+  const PORT = process.env.PORT || 3000;
+  app.listen(PORT, () => {
+    console.log(`[Baby Bites] Server running on port ${PORT}`);
+  });
+}
+
+module.exports = app;
 
 // ============================================================
 // SCHEMAS
