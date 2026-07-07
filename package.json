@@ -1,0 +1,20 @@
+{
+  "name": "baby-bites-server",
+  "version": "1.0.0",
+  "description": "Baby Bites API — Vietnamese pediatric nutrition AI meal planner powered by Gemini",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.0",
+    "express": "^4.21.0",
+    "dotenv": "^16.4.7"
+  },
+  "keywords": ["baby", "nutrition", "meal-plan", "gemini", "ai"],
+  "license": "MIT"
+}
